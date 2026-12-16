@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:53:21+08:00",
+  "updated_at": "2026-12-16T19:40:00+08:00",
   "platforms": [
     "smzdm",
     "52pojie"
@@ -1093,12 +1093,13 @@
       "smzdm": {
         "status": "success",
         "message": "签到成功，连签 3 天",
-        "time": "14:53"
+        "skipped": true,
+        "time": "19:40"
       },
       "52pojie": {
         "status": "failed",
         "message": "被吾爱'安域防护'JS 盾拦截（云端 IP 触发），本次未签到",
-        "time": "14:53"
+        "time": "19:40"
       }
     }
   }
