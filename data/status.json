@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T05:56:22+08:00",
+  "updated_at": "2026-12-22T14:32:35+08:00",
   "platforms": [
     "smzdm",
     "52pojie"
@@ -1166,12 +1166,12 @@
       "smzdm": {
         "status": "failed",
         "message": "验证码输入错误，请重新输入",
-        "time": "05:56"
+        "time": "14:32"
       },
       "52pojie": {
         "status": "failed",
         "message": "被吾爱'安域防护'JS 盾拦截（云端 IP 触发），本次未签到",
-        "time": "05:56"
+        "time": "14:32"
       }
     }
   }
